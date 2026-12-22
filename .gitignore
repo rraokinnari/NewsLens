@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+newslens.db
+__pycache__/
+.venv/
+venv/
+app_backup.py
+models/news_embedding_model

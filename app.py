@@ -6,6 +6,7 @@ import joblib
 import torch
 import os
 import html
+import sys
 import requests
 import sqlite3
 import transformers
@@ -371,6 +372,9 @@ def load_data():
 def load_classifier():
     print("PyTorch version:", torch.__version__)
     print("Transformers version:", transformers.__version__)
+    print("CLOUD PYTHON VERSION:", sys.version)
+    print("CLOUD PYTORCH VERSION:", torch.__version__)
+    print("CLOUD TRANSFORMERS VERSION:", transformers.__version__)
     model_path = "models/logistic_regression.pkl"
 
     if not os.path.exists(model_path):

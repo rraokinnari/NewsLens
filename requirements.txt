@@ -1,11 +1,10 @@
-
-streamlit
+streamlit==1.57.0
 pandas
 numpy
-scikit-learn
+scikit-learn==1.6.1
 joblib
-sentence-transformers
-transformers
-torch
+sentence-transformers==5.4.1
+transformers==5.7.0
+torch==2.11.0
 sentencepiece
 requests

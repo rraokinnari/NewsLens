@@ -8,6 +8,7 @@ import os
 import html
 import requests
 import sqlite3
+import transformers
 from sentence_transformers import SentenceTransformer
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 from sklearn.metrics.pairwise import cosine_similarity
@@ -368,7 +369,8 @@ def load_data():
 
 @st.cache_resource
 def load_classifier():
-
+    print("PyTorch version:", torch.__version__)
+    print("Transformers version:", transformers.__version__)
     model_path = "models/logistic_regression.pkl"
 
     if not os.path.exists(model_path):
